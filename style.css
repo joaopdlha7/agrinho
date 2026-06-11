@@ -1,0 +1,175 @@
+/* Fundo Verde Bem Claro e texto escuro */
+body {
+    background-color: #eaf5ee;
+    color: #1b2e22;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Container para alinhar o conteúdo */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Cabeçalho do site */
+header {
+    background-color: #1b3d22;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: #ffffff;
+}
+
+header p {
+    color: #dbebe0; 
+    font-size: 18px; 
+    margin-top: 10px;
+}
+
+/* Seções da página */
+section {
+    margin-bottom: 40px;
+}
+
+/* Alinhamento dos tópicos */
+.pilares {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Estilo dos cards */
+.card {
+    flex: 1;
+    background-color: #ffffff;
+    border: 1px solid #d1ebd9;
+    border-left: 6px solid #4a3329;
+    padding: 25px;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(27, 61, 34, 0.08);
+}
+
+/* Introdução maior */
+.introducao .card {
+    padding: 40px;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.introducao .card h2 {
+    font-size: 28px;
+    margin-top: 0;
+    color: #1b3d22;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #1b3d22;
+}
+
+strong {
+    color: #1b3d22; 
+    font-weight: bold;
+}
+
+/* Imagens */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+
+/* Botão de interação */
+button {
+    background-color: #2e693b; 
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background 0.2s;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #1b4725; 
+}
+
+/* Rodapé */
+footer {
+    background-color: #1b3d22; 
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+    color: #dbebe0;
+}
+
+/* --- ESTILOS DO QUIZ --- */
+.pergunta-bloco {
+    background-color: #ffffff;
+    border: 1px solid #d1ebd9;
+    border-radius: 4px;
+    padding: 15px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.pergunta-bloco p {
+    font-weight: bold;
+    color: #1b3d22;
+    margin-top: 0;
+}
+
+/* Formato de retângulo para as alternativas */
+.opcoes-label {
+    display: flex;
+    align-items: center;
+    background-color: #f9fbf9;
+    border: 2px solid #e2f0e7;
+    border-radius: 6px;
+    padding: 12px 15px;
+    margin: 10px 0;
+    cursor: pointer;
+    color: #1b2e22;
+    transition: all 0.2s ease;
+}
+
+.opcoes-label:hover {
+    background-color: #edf7f1;
+    border-color: #2e693b;
+}
+
+.opcoes-label input[type="radio"] {
+    margin-right: 12px;
+    accent-color: #2e693b;
+}
+
+#resultado-quiz {
+    background-color: #d4ebd9; 
+    border: 1px solid #2e693b;
+    color: #113017;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 4px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Responsividade (Celular) */
+@media (max-width: 768px) {
+    .pilares {
+        flex-direction: column;
+    }
+}
